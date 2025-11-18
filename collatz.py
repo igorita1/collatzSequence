@@ -7,11 +7,12 @@ def collatzCheck(number):
 #Function made to print collatz sequence
 def collatzSequence(number):
     print(number)
-    if number != 1 and number > 0: #Avoiding an infinite loop by checking for negative numbers or zero            
-        col = collatzCheck(number)
-        print(col)
-        while col != 1:
-            col = collatzCheck(col)
+    try:
+        if number != 1 and number > 0: #Avoiding an infinite loop by checking for negative numbers or zero            
+            col = collatzCheck(number)
             print(col)
-
-    
+            while col != 1:
+                col = collatzCheck(col)
+                print(col)
+    except TypeError:
+        print(f"Error: {number} is not a number")

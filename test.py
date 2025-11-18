@@ -1,2 +1,3 @@
 from collatz import collatzSequence 
-collatzSequence(0)
+collatzSequence('hello')
+collatzSequence(234)
